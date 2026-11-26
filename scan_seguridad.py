@@ -3,7 +3,6 @@ import sys
 with open('ventas.json') as archivo:
     contenido = archivo.read().lower()
 
-# Simulación: buscar el nombre de una clave API en los datos.
 if 'api_key' in contenido:
     print('Error: posible clave API expuesta en ventas.json')
     sys.exit(1)
